@@ -1,25 +1,76 @@
 .nav {
-  background: white;
-  border-bottom: 1px solid #e8e8e8;
   position: sticky;
   top: 0;
   z-index: 50;
+  background: #0b1220;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
 }
-.container {
-  max-width: 1000px;
+.inner {
+  max-width: 1100px;
   margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.75rem 1rem;
+  padding: 0.7rem 1rem;
+  gap: 1rem;
 }
-.logo {
-  font-weight: 700;
-  color: #111;
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #e6f2ff;
   text-decoration: none;
+  font-weight: 700;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #0b74de;
+  box-shadow: 0 6px 14px rgba(11, 116, 222, 0.14);
+}
+.links {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
 }
 .links a {
-  margin-left: 1rem;
+  color: #9fb3d9;
   text-decoration: none;
-  color: #555;
+  padding: 0.4rem 0.55rem;
+  border-radius: 8px;
+  font-weight: 500;
+}
+.links a:hover {
+  background: rgba(255, 255, 255, 0.02);
+  color: #fff;
+}
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+.cta {
+  background: #0b74de;
+  color: #fff;
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+}
+.burger {
+  display: none;
+  background: transparent;
+  border: 0;
+  color: #9fb3d9;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .links {
+    display: none;
+  }
+  .burger {
+    display: inline-flex;
+  }
 }

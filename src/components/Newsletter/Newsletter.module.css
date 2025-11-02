@@ -1,0 +1,48 @@
+.box {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  max-width: 100%;
+}
+.box h4 {
+  margin: 0 0 0.35rem;
+  color: #fff;
+}
+.subtitle {
+  margin: 0 0 1rem;
+  color: #9fb3d9;
+  font-size: 0.95rem;
+}
+.form {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.input {
+  flex: 1;
+  padding: 0.55rem 0.7rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: transparent;
+  color: #fff;
+  outline: none;
+}
+.btn {
+  background: #0b74de;
+  color: #fff;
+  border: 0;
+  padding: 0.55rem 0.85rem;
+  border-radius: 10px;
+  font-weight: 700;
+}
+.success {
+  margin-top: 0.6rem;
+  color: #8ee37b;
+  font-size: 0.92rem;
+}
+.error {
+  margin-top: 0.6rem;
+  color: #ff7b7b;
+  font-size: 0.92rem;
+}
