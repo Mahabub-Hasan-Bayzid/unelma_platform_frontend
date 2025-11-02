@@ -1,0 +1,19 @@
+.card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  gap: 1rem;
+}
+.cover {
+  width: 200px;
+  object-fit: cover;
+}
+.body {
+  padding: 1rem;
+}
+.read {
+  color: #0b74de;
+  text-decoration: none;
+  font-weight: 600;
+}
